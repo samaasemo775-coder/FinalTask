@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بحث: لغة JavaScript ودورها في جعل صفحات الويب تفاعلية</title>
+    <!-- ربط ملف التصميم CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <ul>
+            <li><a href="#intro">المقدمة</a></li>
+            <li><a href="#concept">المفهوم</a></li>
+            <li><a href="#why">لماذا JS؟</a></li>
+            <li><a href="#uses">الاستخدامات</a></li>
+            <li><a href="#example">مثال تطبيقي</a></li>
+            <li><a href="#conclusion">الخاتمة</a></li>
+            <li><a href="#refs">المراجع</a></li>
+        </ul>
+        <button class="theme-btn" onclick="toggleDarkMode()">🌙 تبديل المظهر</button>
+    </nav>
+
+    <header>
+        <p>بحث بعنوان</p>
+        <h1>لغة JavaScript ودورها في جعل صفحات الويب تفاعلية</h1>
+        <div class="student-info">
+            <p><strong>إعداد الطالبة:</strong> سلمى رضا المنجي محمد الباز</p>
+            <p><strong>الرقم الجامعي:</strong> 2504363</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <section id="intro">
+            <h2>أولاً: المقدمة</h2>
+            <p>أصبحت مواقع الويب من أهم وسائل الحصول على المعلومات والتواصل والتعلم والتسوق عبر الإنترنت. ومع تطور هذه المواقع، لم يعد المستخدم يكتفي بقراءة النصوص ومشاهدة الصور فقط، بل أصبح يتوقع التفاعل مع عناصر الصفحة بسهولة وسرعة.</p>
+            <p>وتُعد لغة <strong>JavaScript</strong> من لغات البرمجة المهمة في تطوير الويب، حيث تساعد على إضافة التفاعل والحركة إلى صفحات المواقع، مثل الاستجابة لنقرات المستخدم، والتحقق من البيانات المدخلة، وتحديث محتوى الصفحة دون الحاجة إلى إعادة تحميلها في كثير من الحالات.</p>
+            <p>يهدف هذا التقرير إلى التعريف بلغة JavaScript، وتوضيح أهم استخداماتها ودورها في تطوير صفحات ويب تفاعلية، مع تقديم أمثلة برمجية بسيطة.</p>
+        </section>
+
+        <section id="concept">
+            <h2>ثانياً: مفهوم لغة JavaScript</h2>
+            <p><strong>JavaScript</strong> (واختصاراً JS) هي لغة برمجة عالية المستوى (High-Level)، وتفسيرية (Interpreted)، وتُصنف كواحدة من لغات البرمجة الأكثر شيوعاً واستخداماً في العالم.</p>
+            <p>تتميز JavaScript بأنها تعمل بشكل أساسي داخل متصفح المستخدم (Client-Side)، مما يعني أن الكود يُنفذ مباشرة على جهاز الكمبيوتر أو الهاتف الخاص بالزائر دون الحاجة للرجوع المستمر إلى الخادم (Server). تمنح هذه الميزة المواقع القدرة على معالجة البيانات وتحديث المحتويات بشكل لحظي وفوري. ومع التطور التقني، امتدت JavaScript لتصبح لغة متكاملة تعمل أيضاً على الخوادم (Server-Side) باستخدام بيئات تشغيل حديثة.</p>
+        </section>
+
+        <section id="why">
+            <h2>ثالثاً: لماذا نستخدم JavaScript؟</h2>
+            <ul>
+                <li><strong>تحقيق التفاعلية اللحظية:</strong> تمنح الموقع القدرة على الاستجابة الفورية لأفعال المستخدم (النقرات وتحريك الفأرة).</li>
+                <li><strong>تحديث البيانات ديناميكياً:</strong> تتيح جلب وعرض بيانات جديدة من السيرفر وعرضها فوراً دون الحاجة لإعادة تحميل (Refresh) الصفحة كاملة.</li>
+                <li><strong>تخفيف العبء على الخوادم:</strong> معالجة البيانات والتحقق منها على جهاز المستخدم مباشرة قبل إرسالها لقاعدة البيانات.</li>
+            </ul>
+        </section>
+
+        <section id="uses">
+            <h2>رابعاً: أبرز استخدامات JavaScript البرمجية</h2>
+            
+            <h3>1. التفاعل مع الأزرار (Button Interaction)</h3>
+            <p>تُستخدم JS للتحكم في سلوك الأزرار؛ فعندما يضغط المستخدم على زر معين، تلتقط اللغة هذا "الحدث" (Event) وتنفذ أمراً برمجياً فورياً، مثل فتح قائمة جانبية، أو إظهار نافذة منبثقة، أو تشغيل فيديو.</p>
+
+            <h3>2. التحقق من البيانات في النماذج (Form Validation)</h3>
+            <p>قبل أن يقوم المستخدم بإرسال بيانات التسجيل (البريد الإلكتروني أو كلمة المرور)، تقوم JavaScript بفحص المدخلات. فمثلاً، إذا نسي المستخدم كتابة رمز "@" في البريد، تمنع JS إرسال النموذج وتظهر له رسالة تحذيرية حمراء فوراً.</p>
+            
+            <div class="interactive-box form-demo">
+                <p><strong>جرّبي ميزة التحقق من البريد الإلكتروني عملياً:</strong></p>
+                <input type="text" id="emailInput" placeholder="أدخلي بريداً إلكترونياً للتجربة...">
+                <button class="action-btn" onclick="validateEmail()">تحقق الآن</button>
+                <p id="emailFeedback"></p>
+            </div>
+
+            <h3>3. تغيير محتوى الصفحة (DOM Manipulation)</h3>
+            <p>تستطيع JavaScript الوصول إلى بنية الصفحة وتغيير النصوص، أو استبدال الصور، أو تعديل ألوان التنسيق بناءً على شروط برمجية محددة ولحظية.</p>
+        </section>
+
+        <section id="example">
+            <h2>خامساً: مثال برمجي تطبيقي بسيط</h2>
+            <p>يوضح الكود التالي كود HTML يحتوي على زر، وعند الضغط عليه تقوم لغة JavaScript بتغيير النص المعروض فوراً وبشكل تفاعلي:</p>
+
+<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="ar"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;تطبيق JavaScript بسيط&lt;/title&gt;
+    &lt;style&gt;
+        body { text-align: center; font-family: Arial, sans-serif; margin-top: 50px; }
+        button { padding: 10px 20px; font-size: 16px; cursor: pointer; }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+    &lt;h1 id="message"&gt;مرحباً بك في موقعنا الساكن!&lt;/h1&gt;
+    &lt;button onclick="changeText()"&gt;اضغط هنا لتفعيل الذكاء&lt;/button&gt;
+
+    &lt;script&gt;
+        function changeText() {
+            document.getElementById("message").innerHTML = "تم تفعيل JavaScript بنجاح.. الصفحة الآن تفاعلية!";
+            document.getElementById("message").style.color = "green";
+        }
+    &lt;/script&gt;
+
+</body>
+</html></code></pre>
+
+            <div class="interactive-box">
+                <p><strong>نتيجة تشغيل الكود أعلاه مباشرة:</strong></p>
+                <h3 id="demoMessage">مرحباً بك في موقعنا الساكن!</h3>
+                <button class="action-btn" onclick="changeDemoText()">اضغط هنا لتفعيل الذكاء</button>
+            </div>
+        </section>
+
+        <section id="conclusion">
+            <h2>سادساً: خاتمة البحث</h2>
+            <p>بناءً على ما تم استعراضه، يتضح أن لغة JavaScript لم تعد مجرد أداة إضافية لتحريك بعض الصور على المتصفح، بل أصبحت لغة برمجية سيادية ومحورية تُدير الويب الحديث بكافة أبعاده. إن التكامل الفريد بين بنية HTML، وجماليات CSS، وذكاء JavaScript البرمجي هو الذي جعل من تصفح الإنترنت تجربة مرنة، سريعة، وممتعة. ومما لا شك فيه أن مستقبل تطوير البرمجيات سيظل مرتبطاً بشكل وثيق بتطور هذه اللغة وتوسعها المستمر في شتى المجالات الرقمية.</p>
+        </section>
+
+        <section id="refs">
+            <h2>سابعاً: المصادر والمراجع العلمية (References)</h2>
+            <ol>
+                <li>
+                    <strong>توثيقات شبكة مطوري موزيلا الرسمية (MDN Web Docs):</strong><br>
+                    المرجع الشامل لتعريف اللغة ودورها الديناميكي في المتصفح.<br>
+                    الرابط: <a class="ref-link" href="https://mozilla.org" target="_blank">موسوعة MDN لتوثيق JavaScript</a>
+                </li>
+                <li>
+                    <strong>منصة أكاديمية W3Schools التعليمية للويب:</strong><br>
+                    دليل المقارنات الهيكلية بين لغات الويب وتطبيقاتها البرمجية والنظرية.<br>
+                    الرابط: <a class="ref-link" href="https://w3schools.com" target="_blank">دروس ومراجع JavaScript في W3Schools</a>
+                </li>
+                <li>
+                    <strong>منصة كورسيرا التعليمية العالمية (Coursera):</strong><br>
+                    المقالات الأكاديمية التي تشرح استخدامات JavaScript الحديثة وقدراتها في التطوير الشامل (Full-Stack).<br>
+                    الرابط: <a class="ref-link" href="https://coursera.org" target="_blank">مقال Coursera حول استخدامات JavaScript</a>
+                </li>
+            </ol>
+        </section>
+    </div>
+
+    <footer>
+        <p>تم تصميم هذه الصفحة التفاعلية لعرض بحث الطالبة: سلمى رضا المنجي محمد الباز © 2026</p>
+    </footer>
+
+    <!-- ربط ملف التفاعل JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
